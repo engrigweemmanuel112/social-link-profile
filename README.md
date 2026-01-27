@@ -14,15 +14,15 @@ This project displays a personal profile card with an Image, location, bio, and 
  <ul> 
   <l>Profile card layout</l>
 
-  </l>Client image and personal details</l>
+  <l>Client image and personal details</l>
 
-  </l>Social media buttons with external links</l>
+  <l>Social media buttons with external links</l>
 
-  </l>Responsive design for different screen sizes</l>
+  <l>Responsive design for different screen sizes</l>
 
-  </l> Simple and clean UI </l>
+  <l>Simple and clean UI </l>
 
-  </l>Semantic HTML structure</l>
+  <l>Semantic HTML structure </l>
  <ul>
 
 🛠️ # Built With
