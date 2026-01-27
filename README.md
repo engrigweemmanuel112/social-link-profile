@@ -27,18 +27,21 @@ This project displays a personal profile card with an Image, location, bio, and 
 
 🛠️ <h2> Built With </h2>
 
-- HTML5
+<ul>
+ <li>HTML5</li>
+ <li>CSS3</li>
+</ul>
 
-- CSS3
+✨ <h2>Customization Ideas<h2>
 
-✨ # Customization Ideas
+<ul>
+ <li>  Add hover animations to buttons</li>
+ <li>  Improve accessibility (ARIA labels, focus states)</li>
+ <li>  Replace buttons with styled anchor tags</li>
+ <li> Add dark/light mode toggle</li>
+ <li> Make the layout fully mobile-first</li>
 
-- Add hover animations to buttons
+</ul>
 
-- Improve accessibility (ARIA labels, focus states)
 
-- Replace buttons with styled anchor tags
 
-- Add dark/light mode toggle
-
-- Make the layout fully mobile-first
