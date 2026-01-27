@@ -1,16 +1,15 @@
 
-# social-link-profile
-#Social Link Profile – Jessica Randall
+# Social Link Profile – Jessica Randall
 
 A simple and responsive social link profile page built with HTML and CSS.
 This project displays a personal profile card with an Image, location, bio, and quick links to social platforms.
 
 
-📝 # Description
+📝 #Description
 
 The Social Link Profile project is a static web page designed to showcase a Staff profile and provide easy access to social media links. It is inspired by common link-in-bio layouts and focuses on clean structure, accessibility, and basic responsiveness.
 
-🚀 # Features
+🚀 #Features
 
 -Profile card layout
 
