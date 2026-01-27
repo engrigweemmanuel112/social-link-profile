@@ -4,7 +4,7 @@
 A simple and responsive social link profile page built with HTML and CSS.
 This project displays a personal profile card with an Image, location, bio, and quick links to social platforms.
 
-<img src="./asset/social profile img.png">
+<img src="assset/social profile img.png">
 
 
 📝 <h2>Description </h2>
