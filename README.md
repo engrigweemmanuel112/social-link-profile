@@ -11,17 +11,19 @@ This project displays a personal profile card with an Image, location, bio, and 
 
 🚀 <h2>Features<h2>
 
- <ul> Profile card layout
+ <ul> 
+  <l>Profile card layout</l>
 
-- Client image and personal details
+  </l>Client image and personal details</l>
 
-- Social media buttons with external links
+  </l>Social media buttons with external links</l>
 
-- Responsive design for different screen sizes
+  </l>Responsive design for different screen sizes</l>
 
-- Simple and clean UI
+  </l> Simple and clean UI </l>
 
-- Semantic HTML structure <ul>
+  </l>Semantic HTML structure</l>
+ <ul>
 
 🛠️ # Built With
 
