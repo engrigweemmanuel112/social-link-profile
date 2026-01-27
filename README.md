@@ -24,15 +24,14 @@ This project displays a personal profile card with an Image, location, bio, and 
 
   <li>Semantic HTML structure </li>
  <ul>
-
-🛠️ <h2> Built With </h2>
+ 🛠️ <h2> Built With </h2>
 
 <ul>
  <li>HTML5</li>
  <li>CSS3</li>
 </ul>
 
-✨ <h2>Customization Ideas<h2>
+✨ <h2>Customization Ideas</h2>
 
 <ul>
  <li>  Add hover animations to buttons</li>
