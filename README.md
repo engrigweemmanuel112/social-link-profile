@@ -4,8 +4,8 @@
 A simple and responsive social link profile page built with HTML and CSS.
 This project displays a personal profile card with an Image, location, bio, and quick links to social platforms.
 
-<img src="https://social-link-profile-azure-alpha.vercel.app/">
-<img src=" ">
+<img src="./asset/social profile img.png">
+
 
 📝 <h2>Description </h2>
 
@@ -26,15 +26,14 @@ This project displays a personal profile card with an Image, location, bio, and 
 
   <li>Semantic HTML structure </li>
  <ul>
+  
  🛠️ <h2> Built With </h2>
-
 <ul>
  <li>HTML5</li>
  <li>CSS3</li>
 </ul>
 
 ✨ <h2>Customization Ideas</h2>
-
 <ul>
  <li>  Add hover animations to buttons</li>
  <li>  Improve accessibility (ARIA labels, focus states)</li>
