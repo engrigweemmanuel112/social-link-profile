@@ -7,11 +7,11 @@ This project displays a personal profile card with an Image, location, bio, and 
 
 📝 <h2>Description <h2>
 
-The Social Link Profile project is a static web page designed to showcase a Staff profile and provide easy access to social media links. It is inspired by common link-in-bio layouts and focuses on clean structure, accessibility, and basic responsiveness.
+<p>The Social Link Profile project is a static web page designed to showcase a Staff profile and provide easy access to social media links. It is inspired by common link-in-bio layouts and focuses on clean structure, accessibility, and basic responsiveness.<p>
 
-🚀 #Features
+🚀 <h2>Features<h2>
 
--Profile card layout
+ <ul> Profile card layout
 
 - Client image and personal details
 
@@ -21,7 +21,7 @@ The Social Link Profile project is a static web page designed to showcase a Staf
 
 - Simple and clean UI
 
-- Semantic HTML structure
+- Semantic HTML structure <ul>
 
 🛠️ # Built With
 
