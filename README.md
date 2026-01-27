@@ -5,8 +5,9 @@ A simple and responsive social link profile page built with HTML and CSS.
 This project displays a personal profile card with an Image, location, bio, and quick links to social platforms.
 
 <img src="assset/social profile img.png">
+
 <p>
- <a href="https://social-link-profile-8xncvee8g-emmanuel-igwes-projects.vercel.app/">
+ <a href="https://social-link-profile-8xncvee8g-emmanuel-igwes-projects.vercel.app/"> CHECK THE DESIGN </a>
 </p>
 
 📝 <h2>Description </h2>
